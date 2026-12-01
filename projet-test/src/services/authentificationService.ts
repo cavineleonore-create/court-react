@@ -1,3 +1,5 @@
+import { API_BASE_URL } from '../api';
+
 
 type LoginResponse = {
   authenticated: boolean;
@@ -16,7 +18,7 @@ export default class AuthentificationService {
   static isAuthenticated = false;
 
   static async login(username: string, password: string): Promise<boolean> {
-    const response = await fetch('http://127.0.0.1:3001/login', {
+    const response = await fetch(`${API_BASE_URL}/login`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ username, password }),

@@ -9,7 +9,7 @@ export function Nav() {
                 <span className="font-bold text-white">MonAppReact</span>
                 {/* Menu Écran Large */}
                 <div className="hidden md:flex items-center gap-6">
-                    <NavLink to="home" className="hover:text-purple-300">Accueil</NavLink>
+                    <NavLink to="/home" className="hover:text-purple-300">Accueil</NavLink>
                     <NavLink to="/search" className="hover:text-purple-300">Rechercher</NavLink>
                     <NavLink to="/about" className="hover:text-purple-300">À propos</NavLink>
                     <NavLink to="/cats" className="hover:text-purple-300">Cats</NavLink>
@@ -25,7 +25,7 @@ export function Nav() {
             {/* Menu Déroulant Mobile */}
         {isOpen && (
             <div className="md:hidden flex flex-col gap-2 mt-3 pt-3 border-t border-slate-800">
-                <NavLink to="/" onClick={() => setIsOpen(false)}>Accueil</NavLink>{/*inverse isOpen*/}
+                <NavLink to="/home" onClick={() => setIsOpen(false)}>Accueil</NavLink>{/*inverse isOpen*/}
                 <NavLink to="/search" onClick={() => setIsOpen(false)}>Rechercher</NavLink>
                 <NavLink to="/about" onClick={() => setIsOpen(false)}>À propos</NavLink>
                 <NavLink to="/cats" onClick={() => setIsOpen(false)}>Cats</NavLink>
